@@ -2,6 +2,7 @@ import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 import { title } from "process";
 import { FaGithub, FaGlobe, FaYoutube } from "react-icons/fa";
+import { deserialize } from "v8";
 
 export const DATA = {
   name: "Pravallika Kambhampati",
@@ -9,9 +10,9 @@ export const DATA = {
   url: "https://pravallika-kambhampati.github.io/",
   location: "Minneapolis, MN",
   locationLink: "https://www.google.com/maps/place/minneapolis",
-  description: "24. Student. Love CS, Books & Food.",
+  description: "25. Software Engineer. Love CS, Books & Food.",
   summary:
-    "I am a second year MS student in Computer Science at the University of Minnesota, Twin Cities (UMN). I am currently working as a Graduate Research Assistant in the Hulleman Lab at the University of Minnesota, Medical School. My research focuses on analyzing retinal pigment epithelium (RPE) cell images from porcine and mice eyes. I am currently examining and quantifying deposits in these images, contributing to our understanding of retinal diseases, particularly age-related macular degeneration (AMD). I have also taken on the development and maintenance of the [lab’s site](https://hulleman-lab.umn.edu/).",
+    "I’m a software engineer with a strong foundation in networking and distributed systems. My work spans network operating systems, protocol internals, and observability tooling, with a focus on building debuggable, reliable systems that scale. I’ve worked on production networking software at Arrcus, infrastructure and network automation at Tesla, and large-scale enterprise networks at Cisco.  I enjoy working close to systems—where software meets networks—and I’m especially interested in routing protocols, infrastructure tooling, and making complex systems easier to understand and operate.",
   avatarUrl: "./me2.jpg",
   skills: [
     "Python",
@@ -93,6 +94,41 @@ export const DATA = {
 
   work: [
     {
+      company: "Arrcus",
+      href: "https://arrcus.com/",
+      badges: [],
+      location: "San Jose",
+      title: "Software Engineer",
+      logoUrl: "./arrcus.jpeg",
+      start: "Jan 2026",
+      end: "Present",
+      description: "",
+    },
+    {
+      company: "Tesla",
+      href: "",
+      badges: [],
+      location: "Fremont",
+      title: "Network Engineer Intern",
+      logoUrl: "./tesla.jpg",
+      start: "Sept 2025",
+      end: "Dec 2025",
+      description:
+        "Developed a Grok-based chat agent that provides real-time, historical, and comparative Data Center Hardware SKU pricing and details to support faster decision-making for DC operations and procurement. Led the deployment of next-gen AI Fabric switches across Tesla’s DC network, automating configuration templates, NetBox provisioning, designing leaf-spine architecture, and implementing gNMI-based telemetry for real-time monitoring and high-throughput scalability. Designed and deployed Grafana dashboards to monitor GPU cluster utilization, performance trends, and alert metrics, enhancing visibility into compute resource health across Tesla’s DC & AI infrastructure.",
+    },
+    {
+      company: "Arrcus",
+      href: "https://arrcus.com/",
+      badges: [],
+      location: "San Jose",
+      title: "Software Engineer Intern",
+      logoUrl: "./arrcus.jpeg",
+      start: "June 2025",
+      end: "Sept 2025",
+      description:
+        "Contributed to the ArcOS network operating system on the protocols team, focusing on IS-IS debuggability and observability. Implemented new CLI commands in IS-IS by extending ConfD/YANG models and avl tree data structures to expose TLV-137 mappings, enabling engineers to resolve system IDs into human-readable hostnames. Built fine-grained IS-IS debug filters with CLI integration, allowing targeted tracing of prefixes, metric updates, and route contributors, significantly reducing log noise during troubleshooting. Collaborated with senior engineers on protocol internals, working with low-level C code, ConfD/YANG callbacks, and AVL tree data structures, gaining hands-on experience in performance-sensitive debugging in large-scale routing systems.",
+    },
+    {
       company: "University of Minnesota Medical School",
       href: "https://med.umn.edu/",
       badges: [],
@@ -100,7 +136,7 @@ export const DATA = {
       title: "Graduate Research Assistant",
       logoUrl: "./uofmn.jpg",
       start: "June 2024",
-      end: "Present",
+      end: "June 2025",
       description:
         "Designed and optimized Java programs to analyze longitudinal data, quantifying hydroxyapatite (HAP) deposits in retinal pigment epithelium (RPE) cell images from mouse and porcine models, contributing to advancements in treatments for retinal diseases like AMD. Automated image analysis workflows by developing robust batch processing scripts, boosting efficiency, and ensuring data processing consistency and reliability. Developed and maintained the Hulleman Lab website, overseeing front-end and back-end functionalities.",
     },
